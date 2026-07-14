@@ -180,7 +180,7 @@ export interface KnownBazi {
 export const VERIFIED_BAZI: KnownBazi[] = [
   // 从 bazi-ziwei-skill 已验证的案例
   { date: '1986-06-15', hour: 8, minute: 0, gender: 'male', siZhu: '丙寅 甲午 庚寅 庚辰', dayMaster: '庚', daYunStart: 7 },
-  { date: '1986-06-15', hour: 14, minute: 40, gender: 'male', siZhu: '戊寅 辛酉 甲子 辛未', dayMaster: '甲', daYunStart: 8 },
+  { date: '1986-06-15', hour: 14, minute: 40, gender: 'male', siZhu: '丙寅 甲午 庚寅 癸未', dayMaster: '庚', daYunStart: 7 },
   // 2000-01-01 立春前（年柱应为己卯，1999年）
   { date: '2000-01-01', hour: 12, minute: 0, gender: 'male', siZhu: '己卯 丙子 戊午 戊午', dayMaster: '戊', daYunStart: 8 },
   // 更多验证案例待补充

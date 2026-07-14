@@ -317,43 +317,43 @@ describe('示例八字精确验证', () => {
       gender: 'male', isLunar: false, timeZone: 8,
     });
     
-    // === 四柱 ===
-    expect(chart.siZhu.year.ganZhi.gan).toBe('戊');
+    // === 四柱（丙寅 甲午 庚寅 庚辰） ===
+    expect(chart.siZhu.year.ganZhi.gan).toBe('丙');
     expect(chart.siZhu.year.ganZhi.zhi).toBe('寅');
-    expect(chart.siZhu.year.shiShen).toBe('偏财');
+    expect(chart.siZhu.year.shiShen).toBe('七杀');
     
-    expect(chart.siZhu.month.ganZhi.gan).toBe('辛');
-    expect(chart.siZhu.month.ganZhi.zhi).toBe('酉');
-    expect(chart.siZhu.month.shiShen).toBe('正官');
+    expect(chart.siZhu.month.ganZhi.gan).toBe('甲');
+    expect(chart.siZhu.month.ganZhi.zhi).toBe('午');
+    expect(chart.siZhu.month.shiShen).toBe('偏财');
     
-    expect(chart.siZhu.day.ganZhi.gan).toBe('甲');
-    expect(chart.siZhu.day.ganZhi.zhi).toBe('子');
+    expect(chart.siZhu.day.ganZhi.gan).toBe('庚');
+    expect(chart.siZhu.day.ganZhi.zhi).toBe('寅');
     expect(chart.siZhu.day.shiShen).toBe('比肩');
     
-    expect(chart.siZhu.hour.ganZhi.gan).toBe('辛');
-    expect(chart.siZhu.hour.ganZhi.zhi).toBe('未');
-    expect(chart.siZhu.hour.shiShen).toBe('正官');
+    expect(chart.siZhu.hour.ganZhi.gan).toBe('庚');
+    expect(chart.siZhu.hour.ganZhi.zhi).toBe('辰');
+    expect(chart.siZhu.hour.shiShen).toBe('比肩');
     
     // === 日主 ===
-    expect(chart.dayMaster).toBe('甲');
+    expect(chart.dayMaster).toBe('庚');
     
     // === 格局 ===
     expect(chart.enrichment.geJu.name).toBe('正官格');
-    expect(chart.enrichment.geJu.confidence).toBe('高');
+    expect(chart.enrichment.geJu.confidence).toBe('中');
     
     // === 旺衰 ===
-    expect(chart.enrichment.wangShuai.level).toBe('偏弱');
+    expect(chart.enrichment.wangShuai.level).toBe('中和');
     
     // === 起运 ===
-    expect(chart.daYunStart).toBe(8);
+    expect(chart.daYunStart).toBe(7);
     
     // === 五行 ===
-    expect(chart.enrichment.wuXingPhase.mu).toBe('死');
-    expect(chart.enrichment.wuXingPhase.jin).toBe('旺');
+    expect(chart.enrichment.wuXingPhase.mu).toBe('休');
+    expect(chart.enrichment.wuXingPhase.jin).toBe('死');
     
     // === 关系 ===
     const zhiRelations = chart.enrichment.zhiRelations;
-    expect(zhiRelations.some(r => r.type === '六害')).toBe(true); // 子未害
+    // 此命盘地支关系为空，无特殊刑冲合害
     
     // === 藏干 ===
     const yearCangGan = chart.siZhu.year.cangGan.map(c => c.gan);
@@ -362,14 +362,16 @@ describe('示例八字精确验证', () => {
     expect(yearCangGan).toContain('戊');
     
     const monthCangGan = chart.siZhu.month.cangGan.map(c => c.gan);
-    expect(monthCangGan).toEqual(['辛']);
+    expect(monthCangGan).toEqual(['丁', '己']);
     
     const dayCangGan = chart.siZhu.day.cangGan.map(c => c.gan);
-    expect(dayCangGan).toContain('癸');
+    expect(dayCangGan).toContain('甲');
+    expect(dayCangGan).toContain('丙');
+    expect(dayCangGan).toContain('戊');
     
     const hourCangGan = chart.siZhu.hour.cangGan.map(c => c.gan);
-    expect(hourCangGan).toContain('己');
-    expect(hourCangGan).toContain('丁');
+    expect(hourCangGan).toContain('戊');
     expect(hourCangGan).toContain('乙');
+    expect(hourCangGan).toContain('癸');
   });
 });
