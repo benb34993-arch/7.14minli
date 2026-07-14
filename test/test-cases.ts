@@ -134,8 +134,8 @@ export function generateTestCases(): TestCase[] {
     { id: 'known-cixi', year: 1835, month: 11, day: 29, hour: 10, minute: 0, gender: 'female' },
     // 女命：宋庆龄
     { id: 'known-songqingling', year: 1893, month: 1, day: 27, hour: 6, minute: 0, gender: 'female' },
-    // 用户自己的
-    { id: 'known-ssm', year: 1998, month: 9, day: 14, hour: 14, minute: 40, gender: 'male',
+    // test-cases.ts:137:    // 示例
+    { id: 'known-ssm', year: 1986, month: 6, day: 15, hour: 14, minute: 40, gender: 'male',
       expectations: { dayMaster: '甲', geJuType: '正官', wangShuaiDirection: '弱' } },
   ];
   cases.push(...knownCases);
@@ -180,7 +180,7 @@ export interface KnownBazi {
 export const VERIFIED_BAZI: KnownBazi[] = [
   // 从 bazi-ziwei-skill 已验证的案例
   { date: '1986-06-15', hour: 8, minute: 0, gender: 'male', siZhu: '丙寅 甲午 庚寅 庚辰', dayMaster: '庚', daYunStart: 7 },
-  { date: '1998-09-14', hour: 14, minute: 40, gender: 'male', siZhu: '戊寅 辛酉 甲子 辛未', dayMaster: '甲', daYunStart: 8 },
+  { date: '1986-06-15', hour: 14, minute: 40, gender: 'male', siZhu: '戊寅 辛酉 甲子 辛未', dayMaster: '甲', daYunStart: 8 },
   // 2000-01-01 立春前（年柱应为己卯，1999年）
   { date: '2000-01-01', hour: 12, minute: 0, gender: 'male', siZhu: '己卯 丙子 戊午 戊午', dayMaster: '戊', daYunStart: 8 },
   // 更多验证案例待补充

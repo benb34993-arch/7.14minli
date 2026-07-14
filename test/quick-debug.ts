@@ -2,7 +2,7 @@
 import { computeBaziChart } from '../src/engine/calculator.js';
 import { execSync } from 'child_process';
 
-const c = {year:1998,month:9,day:14,hour:14,minute:40,gender:'male'};
+const c = {year:1986,month:6,day:15,hour:8,minute:0,gender:'male'};
 
 const ml = computeBaziChart({...c, isLunar:false, timeZone:8});
 

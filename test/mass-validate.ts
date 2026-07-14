@@ -101,7 +101,7 @@ function gen(): Array<{id:string,year:number,month:number,day:number,hour:number
     [1711,9,25,4,0,'male','乾隆'],[1955,10,28,22,0,'male','比尔盖茨'],
     [1955,2,24,19,0,'male','乔布斯'],[1964,9,10,8,0,'male','马云'],
     [1971,6,28,8,0,'male','马斯克'],[624,2,17,8,0,'female','武则天'],
-    [1835,11,29,10,0,'female','慈禧'],[1998,9,14,14,40,'male','用户'],
+    [1835,11,29,10,0,'female','慈禧'],[1986,6,15,8,40,'male','示例'],
   ];
   for (const [y,m,d,h,min,g,name] of celebs) {
     cs.push({id:`名人-${name}`,year:y,month:m,day:d,hour:h,minute:min,gender:g});

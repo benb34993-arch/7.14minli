@@ -7,7 +7,7 @@ import { execSync } from 'child_process';
 const REF = 'C:/Users/ssm/AppData/Local/hermes/skills/bazi-ziwei/calculator';
 
 const testCases = [
-  { year: 1998, month: 9, day: 14, hour: 14, minute: 40, gender: 'male' as const },
+  { year: 1986, month: 6, day: 15, hour: 14, minute: 40, gender: 'male' as const },
   { year: 2000, month: 1, day: 15, hour: 12, minute: 0, gender: 'male' as const },
   { year: 2000, month: 6, day: 15, hour: 0, minute: 0, gender: 'female' as const },
   { year: 1960, month: 3, day: 1, hour: 8, minute: 0, gender: 'male' as const },

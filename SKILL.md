@@ -23,16 +23,16 @@ AI 命理研究助手。核心能力：
 
 ```bash
 # 完整多流派分析
-mingli analyze -y 1998 -m 9 -d 14 -H 14 -M 40 -g male
+mingli analyze -y 1986 -m 6 -d 15 -H 8 -M 0 -g male
 
 # 指定流派
-mingli analyze -y 1998 -m 9 -d 14 -H 14 -M 40 -g male --schools ziping,ditian
+mingli analyze -y 1986 -m 6 -d 15 -H 8 -M 0 -g male --schools ziping,ditian
 
 # JSON 输出
-mingli analyze -y 1998 -m 9 -d 14 -H 14 -M 40 -g male --output json
+mingli analyze -y 1986 -m 6 -d 15 -H 8 -M 0 -g male --output json
 
 # 仅排盘
-mingli chart -y 1998 -m 9 -d 14 -H 14 -M 40 -g male
+mingli chart -y 1986 -m 6 -d 15 -H 8 -M 0 -g male
 ```
 
 ## 安装

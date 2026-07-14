@@ -2,9 +2,9 @@
  * CLI 入口 — mingliresearch-agent v0.2.0
  * 
  * 命令：
- *   mingli analyze -y 1998 -m 9 -d 14 -H 14 -M 40 -g male
- *   mingli adjudicate -y 1998 -m 9 -d 14 -H 14 -M 40 -g male -q "事业,财运"
- *   mingli chart -y 1998 -m 9 -d 14 -H 14 -M 40 -g male
+ *   mingli analyze -y 1986 -m 6 -d 15 -H 8 -M 0 -g male
+ *   mingli adjudicate -y 1986 -m 6 -d 15 -H 8 -M 0 -g male -q "事业,财运"
+ *   mingli chart -y 1986 -m 6 -d 15 -H 8 -M 0 -g male
  */
 
 import { Command } from 'commander';

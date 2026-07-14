@@ -19,7 +19,7 @@ for (const y of [1997,1998,1999,2000,2001,2020,2021,2022,2023,2024,2025,2040]) c
 // 3. 杂气月(8)
 for (const m of [3,6,9,12]) { cases.push({year:2000,month:m,day:15,hour:12,minute:0,gender:'male',focus:`${m}月杂气`}); cases.push({year:2000,month:m,day:15,hour:0,minute:0,gender:'female',focus:`${m}月杂气`}); }
 // 4. 名人(20)
-for (const [y,m,d,h,g] of [[1328,10,21,14,'male'],[1130,10,18,12,'male'],[1711,9,25,4,'male'],[1811,11,26,2,'male'],[1837,9,2,12,'male'],[1866,11,12,4,'male'],[1898,3,5,8,'male'],[1904,8,22,10,'male'],[1955,10,28,22,'male'],[1955,2,24,19,'male'],[1964,9,10,8,'male'],[1971,6,28,8,'male'],[624,2,17,8,'female'],[1835,11,29,10,'female'],[1893,1,27,6,'female'],[1953,1,29,6,'female'],[1998,9,14,14,'male'],[1998,2,9,11,'female'],[1942,8,14,12,'male'],[1983,4,1,16,'male']] as [number,number,number,number,string][]) {
+for (const [y,m,d,h,g] of [[1328,10,21,14,'male'],[1130,10,18,12,'male'],[1711,9,25,4,'male'],[1811,11,26,2,'male'],[1837,9,2,12,'male'],[1866,11,12,4,'male'],[1898,3,5,8,'male'],[1904,8,22,10,'male'],[1955,10,28,22,'male'],[1955,2,24,19,'male'],[1964,9,10,8,'male'],[1971,6,28,8,'male'],[624,2,17,8,'female'],[1835,11,29,10,'female'],[1893,1,27,6,'female'],[1953,1,29,6,'female'],[1986,6,15,8,'male'],[1998,2,9,11,'female'],[1942,8,14,12,'male'],[1983,4,1,16,'male']] as [number,number,number,number,string][]) {
   cases.push({year:y,month:m,day:d,hour:h,minute:0,gender:g as any,focus:'名人'});
 }
 // 5. 真太阳时(10)
@@ -81,7 +81,7 @@ for(const c of tsCases){
 console.log(`\n☀️ 真太阳时: ${tsChanged}/${tsCases.length} 时辰改变`);
 
 // 大运十神验证 (spot check)
-const spotCheck = computeBaziChart({year:1998,month:9,day:14,hour:14,minute:40,gender:'male',isLunar:false,timeZone:8});
+const spotCheck = computeBaziChart({year:1986,month:6,day:15,hour:8,minute:0,gender:'male',isLunar:false,timeZone:8});
 const firstDY = spotCheck.daYun[0]!;
 console.log(`📊 大运十神抽查: ${firstDY.ganZhi.gan}${firstDY.ganZhi.zhi} → gan:${firstDY.ganShiShen} zhi:${firstDY.zhiShiShen}`);
 // Expected: 壬戌, 壬对于甲是偏印, 戌本气戊对于甲是偏财... wait:

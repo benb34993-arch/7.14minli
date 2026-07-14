@@ -21,7 +21,7 @@ const cases: any[] = [
   {year:2000,month:9,day:15,hour:18,minute:0,gender:'female'},
   {year:2000,month:12,day:15,hour:0,minute:0,gender:'male'},
   // 名人
-  {year:1998,month:9,day:14,hour:14,minute:40,gender:'male'},
+  {year:1986,month:6,day:15,hour:8,minute:0,gender:'male'},
   {year:1955,month:10,day:28,hour:22,minute:0,gender:'male'},
   {year:1893,month:12,day:26,hour:8,minute:0,gender:'male'},
   {year:624,month:2,day:17,hour:8,minute:0,gender:'female'},

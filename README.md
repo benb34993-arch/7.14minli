@@ -40,10 +40,10 @@ cd mingliresearch-agent
 npm install
 
 # 开箱即用
-npx tsx src/cli/index.ts adjudicate -y 1998 -m 9 -d 14 -H 14 -M 40 -g male
+npx tsx src/cli/index.ts adjudicate -y 1986 -m 6 -d 15 -H 8 -M 0 -g male
 
 # 真太阳时（可选）
-npx tsx src/cli/index.ts adjudicate -y 1998 -m 9 -d 14 -H 14 -M 40 -g male \
+npx tsx src/cli/index.ts adjudicate -y 1986 -m 6 -d 15 -H 8 -M 0 -g male \
   --true-solar --longitude 102.7 -p "云南昆明"
 ```
 
@@ -51,13 +51,13 @@ npx tsx src/cli/index.ts adjudicate -y 1998 -m 9 -d 14 -H 14 -M 40 -g male \
 
 ```bash
 # 编排者模式 — 多流派+裁判裁决
-mingli adjudicate -y 1998 -m 9 -d 14 -H 14 -M 40 -g male -q "事业,财运"
+mingli adjudicate -y 1986 -m 6 -d 15 -H 8 -M 0 -g male -q "事业,财运"
 
 # 多流派分析
-mingli analyze -y 1998 -m 9 -d 14 -H 14 -M 40 -g male
+mingli analyze -y 1986 -m 6 -d 15 -H 8 -M 0 -g male
 
 # 仅排盘 JSON
-mingli chart -y 1998 -m 9 -d 14 -H 14 -M 40 -g male
+mingli chart -y 1986 -m 6 -d 15 -H 8 -M 0 -g male
 ```
 
 ## 核心能力
