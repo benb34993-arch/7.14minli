@@ -1,0 +1,171 @@
+{
+  "total": 100,
+  "passed": 84,
+  "failed": 16,
+  "elapsed": "11.0",
+  "fieldStats": {
+    "格局(透干vs本气)": 16
+  },
+  "details": [
+    {
+      "date": "2000-06-05 00:00 male",
+      "diffs": [
+        {
+          "field": "格局(透干vs本气)",
+          "refVal": "七杀格",
+          "mlVal": "食神格"
+        }
+      ]
+    },
+    {
+      "date": "2000-06-05 00:00 female",
+      "diffs": [
+        {
+          "field": "格局(透干vs本气)",
+          "refVal": "七杀格",
+          "mlVal": "食神格"
+        }
+      ]
+    },
+    {
+      "date": "2000-06-05 12:00 male",
+      "diffs": [
+        {
+          "field": "格局(透干vs本气)",
+          "refVal": "七杀格",
+          "mlVal": "食神格"
+        }
+      ]
+    },
+    {
+      "date": "2000-06-05 12:00 female",
+      "diffs": [
+        {
+          "field": "格局(透干vs本气)",
+          "refVal": "七杀格",
+          "mlVal": "食神格"
+        }
+      ]
+    },
+    {
+      "date": "2000-12-07 00:00 male",
+      "diffs": [
+        {
+          "field": "格局(透干vs本气)",
+          "refVal": "正官格",
+          "mlVal": "正财格"
+        }
+      ]
+    },
+    {
+      "date": "2000-12-07 00:00 female",
+      "diffs": [
+        {
+          "field": "格局(透干vs本气)",
+          "refVal": "正官格",
+          "mlVal": "正财格"
+        }
+      ]
+    },
+    {
+      "date": "1997-02-03 12:00 male",
+      "diffs": [
+        {
+          "field": "格局(透干vs本气)",
+          "refVal": "正财格",
+          "mlVal": "伤官格"
+        }
+      ]
+    },
+    {
+      "date": "1997-02-03 00:00 female",
+      "diffs": [
+        {
+          "field": "格局(透干vs本气)",
+          "refVal": "正财格",
+          "mlVal": "伤官格"
+        }
+      ]
+    },
+    {
+      "date": "1997-02-04 00:00 female",
+      "diffs": [
+        {
+          "field": "格局(透干vs本气)",
+          "refVal": "偏财格",
+          "mlVal": "食神格"
+        }
+      ]
+    },
+    {
+      "date": "1998-02-03 12:00 male",
+      "diffs": [
+        {
+          "field": "格局(透干vs本气)",
+          "refVal": "食神格",
+          "mlVal": "偏印格"
+        }
+      ]
+    },
+    {
+      "date": "1998-02-03 00:00 female",
+      "diffs": [
+        {
+          "field": "格局(透干vs本气)",
+          "refVal": "食神格",
+          "mlVal": "偏印格"
+        }
+      ]
+    },
+    {
+      "date": "1999-02-05 12:00 male",
+      "diffs": [
+        {
+          "field": "格局(透干vs本气)",
+          "refVal": "偏印格",
+          "mlVal": "七杀格"
+        }
+      ]
+    },
+    {
+      "date": "1999-02-05 00:00 female",
+      "diffs": [
+        {
+          "field": "格局(透干vs本气)",
+          "refVal": "偏印格",
+          "mlVal": "七杀格"
+        }
+      ]
+    },
+    {
+      "date": "2000-02-05 12:00 male",
+      "diffs": [
+        {
+          "field": "格局(透干vs本气)",
+          "refVal": "正官格",
+          "mlVal": "伤官格"
+        }
+      ]
+    },
+    {
+      "date": "2000-02-05 00:00 female",
+      "diffs": [
+        {
+          "field": "格局(透干vs本气)",
+          "refVal": "正官格",
+          "mlVal": "伤官格"
+        }
+      ]
+    },
+    {
+      "date": "2021-02-04 12:00 male",
+      "diffs": [
+        {
+          "field": "格局(透干vs本气)",
+          "refVal": "正官格",
+          "mlVal": "伤官格"
+        }
+      ]
+    }
+  ]
+}

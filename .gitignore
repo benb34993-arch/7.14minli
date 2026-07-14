@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.tsbuildinfo
+chart.json
+chart.txt
+*.html
+.DS_Store
